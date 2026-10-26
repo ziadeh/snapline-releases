@@ -3,6 +3,41 @@
     <channel>
         <title>Snapline</title>
         <item>
+            <title>4.4.0</title>
+            <pubDate>Mon, 26 Oct 2026 09:40:15 +0200</pubDate>
+            <sparkle:version>4.4.0</sparkle:version>
+            <sparkle:shortVersionString>4.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Snapline 4.4.0</h2>
+<p>24 October 2026 · Bigger, clearer buttons on History and Shelf tiles, and Studio projects that open at a useful size.</p>
+<h3>History and the Shelf</h3>
+<ul>
+  <li><strong>One row of buttons on every tile.</strong> Hovering over a capture in History or on the Shelf now shows a single row of round buttons along the top of the picture: Star, the capture's main actions, More, and Delete. The rest of the picture stays clear, so you can still see what you are about to act on.</li>
+  <li><strong>Bigger and easier to hit.</strong> The icons are about half again as large as before, and they follow your Mac's accent color and Light and Dark appearance.</li>
+  <li><strong>Everything else is under More.</strong> More opens the same menu as a right-click on the tile, and each button's tooltip says what it does, or why it is unavailable.</li>
+</ul>
+<h3>Studio</h3>
+<ul>
+  <li><strong>Projects open large.</strong> A Studio project now opens at most of your screen instead of a small window, and the next one opens at the size you last gave it.</li>
+  <li><strong>The timeline fits the project.</strong> The timeline opens just tall enough for this project's lanes, so the picture gets the rest of the room. Opening a project with many lanes no longer leaves an empty band under a project with few.</li>
+  <li><strong>Window recordings show the pointer.</strong> A window recording's frame no longer hides the pointer and its click effects in Studio.</li>
+  <li><strong>Clicks reach the clip under the playhead.</strong> Clicking a clip where the playhead sits now selects the clip.</li>
+</ul>
+<h3>Scrolling Capture</h3>
+<ul>
+  <li><strong>Numbered lines join in the right place.</strong> Pages whose rows differ only in their numbers, such as a log or a numbered list, no longer join at the wrong line.</li>
+</ul>
+]]></description>
+            <enclosure url="https://snap-line.app/updates/Snapline-4.4.0.zip" length="20286488" type="application/octet-stream" sparkle:edSignature="QfVBRai00tXYL5e/fkZZqgHRQRFsCkGYhyMMOSUk4eRx1RH/8l7+8FGD0D3vHGuC6UrVK3a+S2uchjM/Zl00AA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://snap-line.app/updates/Snapline4.4.0-4.3.0.delta" sparkle:deltaFrom="4.3.0" length="2712430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PzJatCPPoXoV74yKu3yKBCw3meB7vpJds76BNc/OlXRnpWPm5heWwJ0mQ/QCHOI8AY/jCVMsN8o3qn9DHrYeBw=="/>
+                <enclosure url="https://snap-line.app/updates/Snapline4.4.0-4.2.0.delta" sparkle:deltaFrom="4.2.0" length="3099594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tTUkNpXjaRKD4R0qufVwQs8NGvqfDyN+gNM9lcNH5qf6m4jI6f1O9vFYWjQFIlVwbOwHIZFrmajZ5ORnZsKDAA=="/>
+                <enclosure url="https://snap-line.app/updates/Snapline4.4.0-4.1.0.delta" sparkle:deltaFrom="4.1.0" length="3637594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="61e65vbpmhNje40JvaHIBMoBZT3aWAw2f7pXrxTjCThfVop//5GAB4gBDwsFt1gbiRjq4B0fRL9lgvQMTVdsDQ=="/>
+                <enclosure url="https://snap-line.app/updates/Snapline4.4.0-4.0.0.delta" sparkle:deltaFrom="4.0.0" length="3815682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QeuSnUqTmNLykP+5iL4lHSI8cp3RGUlyXVV+VQ7SZjOLOJi2ROEiZGGCoD8sVWIVW1T67bfFYmnlFrNRJRl7DQ=="/>
+                <enclosure url="https://snap-line.app/updates/Snapline4.4.0-3.9.0.delta" sparkle:deltaFrom="3.9.0" length="4666650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LP0Ac5ZA5MAJ6orohIuaAKvyA18+MjQIMNcStjMki4yO/+34qf5S1tu5Ui+rG6/7GNzA8DbvGhxkwIb+dle/Dg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>4.3.0</title>
             <pubDate>Fri, 23 Oct 2026 04:55:05 +0300</pubDate>
             <sparkle:version>4.3.0</sparkle:version>
@@ -32,13 +67,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://snap-line.app/updates/Snapline-4.3.0.zip" length="20253733" type="application/octet-stream" sparkle:edSignature="XBBPpDwUmMk+voDLm9q5pcNwzoAp3TLSoFDDzGTPh4jtRqO3YQc7YzzSYdHoGUgX8ymQSPiXRmgzJlZLMShRAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://snap-line.app/updates/Snapline4.3.0-4.2.0.delta" sparkle:deltaFrom="4.2.0" length="2565930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4Ojh8vTcEdNiznVqfdQ3rvpyrpEgPgj2YTSiGlsgy33ezWiZdagQIRC3ISj6d0D6axpUaRPaF+uh+s1PTDnDBg=="/>
-                <enclosure url="https://snap-line.app/updates/Snapline4.3.0-4.1.0.delta" sparkle:deltaFrom="4.1.0" length="3277226" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FCkdVPtgw5yX0ZupPKeP09uly0nBHFsgl6R+KphWQajohNY08K0pL66K4oohDjyE2kLdzo5RSrLWVzqo5rSHAQ=="/>
-                <enclosure url="https://snap-line.app/updates/Snapline4.3.0-4.0.0.delta" sparkle:deltaFrom="4.0.0" length="3491386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AC4Op/W56Vmmbk2K90gaW2gKejksJvMU0OlPBbZSz+gDPGzUx7HtJO2afDmoeM24N1xOozNae3xbqHBU0m4+Bw=="/>
-                <enclosure url="https://snap-line.app/updates/Snapline4.3.0-3.9.0.delta" sparkle:deltaFrom="3.9.0" length="4441262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QjgTSaZxP4l9CduTZIQMfaZrRWr/JdhF/fAinVv3Y/+TBq0zde8jn0lXYgBrlgHyNEgv47LtZFuwkbOU21ENCA=="/>
-                <enclosure url="https://snap-line.app/updates/Snapline4.3.0-3.8.0.delta" sparkle:deltaFrom="3.8.0" length="6227474" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nkRviqJFhQmDoCOQjy1JIM0G43gBUpNBkNLbmaxgL7rNIyDhWcFuD/P2yRdid7gz5c0mYZMMRIazlo0MUSfDCQ=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>4.2.0</title>
