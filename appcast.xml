@@ -3,6 +3,36 @@
     <channel>
         <title>Snapline</title>
         <item>
+            <title>4.5.0</title>
+            <pubDate>Fri, 25 Dec 2026 07:46:12 +0200</pubDate>
+            <sparkle:version>4.5.0</sparkle:version>
+            <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+            <sparkle:shortVersionString>4.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><strong>Typing in Studio?</strong> Go back to the Studio window and press Return there, so your last words are kept. Then install.</p>
+<p>Smart Redact finds more, covers it for good, and tells you when it couldn't check.</p>
+<ul>
+  <li><strong>Finds small text.</strong> In a large screenshot, such as a full 4K screen, Smart Redact often missed text of an ordinary size. It now looks a second time, close up. It still can't find everything, so look a capture over before you share it.</li>
+  <li><strong>Always a solid box.</strong> What Smart Redact covers, it now covers with Solid. If you had chosen Blur or Pixelate for it, that changes with this update. Boxes you draw start as Solid, unless another style is set in Settings.</li>
+  <li><strong>If you used Blur or Pixelate.</strong> Blurred or pixelated text can often be read. Only Solid hides it for good. If you shared a picture or video where one of them covers something important, cover it with Solid and replace the shared file. If it was a password or a key, change it too. Updating Snapline doesn't change files you already saved or shared.</li>
+  <li><strong>"Not checked".</strong> If Smart Redact couldn't check a capture, the capture says so and isn't copied automatically. Press Try Again on its card. An assistant connected through MCP is told too.</li>
+  <li><strong>Small text in Studio videos.</strong> Find Sensitive Text now finds small text in recordings as well. A cover can slip off text that scrolls, so play the recording through before you share it.</li>
+  <li><strong>Studio keeps what you type.</strong> From this version on, words in a caption are kept without pressing Return, and words typed for one title no longer land in another.</li>
+  <li><strong>Fixed a freeze when closing a Studio project.</strong> Snapline could freeze when you closed the window just as the project was saving.</li>
+  <li><strong>Large text is covered to its edges.</strong> The box over big lettering now grows with it.</li>
+  <li><strong>Steadier on macOS 27.</strong> Reading text can fail there for a while. Snapline now tries a second way before it gives up.</li>
+</ul>
+]]></description>
+            <enclosure url="https://snap-line.app/updates/Snapline-4.5.0.zip" length="19982525" type="application/octet-stream" sparkle:edSignature="lH2pui5kZeBt+Nq0AcrWeePcDRA+2iUyJAqS1n7q5+No4NIfu5iW0Hlz1el/6D4dMwtdkggKfjPJP0LKMNSBDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://snap-line.app/updates/Snapline4.5.0-4.4.0.delta" sparkle:deltaFrom="4.4.0" length="12774646" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8UZTWfMRcKr91z+C+8+hJbBCwlMSTIcKpUDhc8ONbZ7WNtpRR0V0Et+M5/FAaSlzMF2suDhHradJLtd9bmJjCw=="/>
+                <enclosure url="https://snap-line.app/updates/Snapline4.5.0-4.3.0.delta" sparkle:deltaFrom="4.3.0" length="12818350" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CSvCpnaE5PiqgAxiC2SJkKnM57DwNUow/d8Cj+EcDLbEx/N4P00HczpsuYBW90rNIjFepXNd6/F/M7watoCoDg=="/>
+                <enclosure url="https://snap-line.app/updates/Snapline4.5.0-4.2.0.delta" sparkle:deltaFrom="4.2.0" length="12861722" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FiWT0Poa0z2QZVEfAQiV+aDktx/y9h+i1/YPSKB7LMxFcZybkP9F7Th7AuF6Iio40K47niWInzOwKLeWdk6gAQ=="/>
+                <enclosure url="https://snap-line.app/updates/Snapline4.5.0-4.1.0.delta" sparkle:deltaFrom="4.1.0" length="12936038" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZxnGIfwjwzoPaMcVTRrgXFCFkC9BLVLopj1OLZAfXsObTRWb7Fzxq+Sa0YczA5GpxuYuj0+FsjDTYmLa+rmCAQ=="/>
+                <enclosure url="https://snap-line.app/updates/Snapline4.5.0-4.0.0.delta" sparkle:deltaFrom="4.0.0" length="12974102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8qRgaMJxZFNPOBvPziYSfsDpzI5apGIR5cXXvpQFjm8fsGKWKaYdWQnmjIURTul0aup7KRkQgWxI3IJQg7HHCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>4.4.0</title>
             <pubDate>Mon, 26 Oct 2026 09:40:15 +0200</pubDate>
             <sparkle:version>4.4.0</sparkle:version>
@@ -29,13 +59,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://snap-line.app/updates/Snapline-4.4.0.zip" length="20286488" type="application/octet-stream" sparkle:edSignature="QfVBRai00tXYL5e/fkZZqgHRQRFsCkGYhyMMOSUk4eRx1RH/8l7+8FGD0D3vHGuC6UrVK3a+S2uchjM/Zl00AA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://snap-line.app/updates/Snapline4.4.0-4.3.0.delta" sparkle:deltaFrom="4.3.0" length="2712430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PzJatCPPoXoV74yKu3yKBCw3meB7vpJds76BNc/OlXRnpWPm5heWwJ0mQ/QCHOI8AY/jCVMsN8o3qn9DHrYeBw=="/>
-                <enclosure url="https://snap-line.app/updates/Snapline4.4.0-4.2.0.delta" sparkle:deltaFrom="4.2.0" length="3099594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tTUkNpXjaRKD4R0qufVwQs8NGvqfDyN+gNM9lcNH5qf6m4jI6f1O9vFYWjQFIlVwbOwHIZFrmajZ5ORnZsKDAA=="/>
-                <enclosure url="https://snap-line.app/updates/Snapline4.4.0-4.1.0.delta" sparkle:deltaFrom="4.1.0" length="3637594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="61e65vbpmhNje40JvaHIBMoBZT3aWAw2f7pXrxTjCThfVop//5GAB4gBDwsFt1gbiRjq4B0fRL9lgvQMTVdsDQ=="/>
-                <enclosure url="https://snap-line.app/updates/Snapline4.4.0-4.0.0.delta" sparkle:deltaFrom="4.0.0" length="3815682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QeuSnUqTmNLykP+5iL4lHSI8cp3RGUlyXVV+VQ7SZjOLOJi2ROEiZGGCoD8sVWIVW1T67bfFYmnlFrNRJRl7DQ=="/>
-                <enclosure url="https://snap-line.app/updates/Snapline4.4.0-3.9.0.delta" sparkle:deltaFrom="3.9.0" length="4666650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LP0Ac5ZA5MAJ6orohIuaAKvyA18+MjQIMNcStjMki4yO/+34qf5S1tu5Ui+rG6/7GNzA8DbvGhxkwIb+dle/Dg=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>4.3.0</title>
