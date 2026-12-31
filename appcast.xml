@@ -3,6 +3,43 @@
     <channel>
         <title>Snapline</title>
         <item>
+            <title>4.7.0</title>
+            <pubDate>Thu, 31 Dec 2026 21:51:06 +0200</pubDate>
+            <sparkle:version>4.7.0</sparkle:version>
+            <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+            <sparkle:shortVersionString>4.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>New in 4.7.0:</p>
+<ul>
+  <li><strong>Is your microphone picking anything up?</strong> If a recording starts and nothing at all comes from it, Snapline tells you.</li>
+  <li><strong>When History can't be read,</strong> it now says so, instead of "No Captures".</li>
+  <li><strong>Paste a picture into the Editor</strong> with Command-V.</li>
+  <li><strong>Record the same area again.</strong> The target menu offers the area you recorded last.</li>
+  <li><strong>The pointer in your screenshots,</strong> if you want it: of the whole display, with the self-timer or of the previous area, but not while Smart Redact runs after every capture. Turn it on in Settings, Capture.</li>
+  <li><strong>See what auto-delete will remove</strong> before you say yes.</li>
+  <li><strong>Captions in Studio.</strong> Text, list and Add Caption are together, and Command-D duplicates captions and annotations.</li>
+  <li><strong>You decide about updates</strong> in Settings, General.</li>
+</ul>
+<p><strong>Typing in Studio?</strong> Go back to the Studio window and press Return there, so your last words are kept. Then install.</p>
+<p>Important from the last versions:</p>
+<ul>
+  <li><strong>If you used Blur or Pixelate.</strong> Blurred or pixelated text can often be read. Only Solid hides it for good. If you shared a picture or video where one of them covers something important, cover it with Solid and replace the shared file. If it was a password or a key, change it too. Updating Snapline doesn't change files you already saved or shared.</li>
+  <li><strong>Always a solid box.</strong> Since 4.5.0, what Smart Redact covers, it covers with Solid, also if you had chosen Blur or Pixelate for it. Boxes you draw start as Solid, unless another style is set in Settings. It still can't find everything, so look a capture over before you share it.</li>
+  <li><strong>"Not checked".</strong> If Smart Redact couldn't check a capture, the capture says so and isn't copied automatically. Press Try Again on its card.</li>
+  <li><strong>Covers in Studio videos.</strong> A cover can slip off text that scrolls, so play the recording through before you share it.</li>
+  <li><strong>Missing a take?</strong> Before 4.5.1, quitting during Record Another Take left the recording out of the project. If you miss one, don't use Remove Unused Media there, and write to support@snap-line.app: it may still be there.</li>
+</ul>
+]]></description>
+            <enclosure url="https://snap-line.app/updates/Snapline-4.7.0.zip" length="20452959" type="application/octet-stream" sparkle:edSignature="R2h5mn2AZMtTDW8HbbwmstQnYkZx9w2xOL2Lddi89Tnh4wE1IxcPOEwnmwbsC8DizAF2tHpUEC9M1IxnLPcOCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://snap-line.app/updates/Snapline4.7.0-4.6.0.delta" sparkle:deltaFrom="4.6.0" length="3008066" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="V+fbt3iG3afDaFf4t8jaxrl/MsNiFAX90fDQ1TqCnmqMHi0gBzeCmPyLNefHSzSgPoO+c9fmGhXHehrVa36uDg=="/>
+                <enclosure url="https://snap-line.app/updates/Snapline4.7.0-4.5.3.delta" sparkle:deltaFrom="4.5.3" length="3392322" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="V+Sl0k+WMgj8oSqEvhlfbdmk+q5yfhZBrQW600rWu39cLnW9K+xTw4vorwctcZYBPL3owmjvFzuVppB7Zy1GBA=="/>
+                <enclosure url="https://snap-line.app/updates/Snapline4.7.0-4.5.2.delta" sparkle:deltaFrom="4.5.2" length="3741986" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0hQWhgqqd8lm4wiC+SjzkSA+oCAV0BVR461GUprmhweR83GesGOHcNexxVkDq44FjTK4o3WPphBPz1Jn8R+3DA=="/>
+                <enclosure url="https://snap-line.app/updates/Snapline4.7.0-4.5.1.delta" sparkle:deltaFrom="4.5.1" length="3799334" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yjk/Wi6JipVPYfkGBZVBI/V/m1Qf1OVykBo30gdM9DSVQvjnOgQQHO1O2HdwhBL6/OncRWQOUaX03QIXxlD6AQ=="/>
+                <enclosure url="https://snap-line.app/updates/Snapline4.7.0-4.5.0.delta" sparkle:deltaFrom="4.5.0" length="4090514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZEhYkYO1f+weRx3G5B4l8ydeExP3uHxVV2uzfU2w19PvTd4UCGhGgg6BA8e21i6l/p2urzrA9QuvZAZsdK3xDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>4.6.0</title>
             <pubDate>Tue, 29 Dec 2026 13:15:00 +0200</pubDate>
             <sparkle:version>4.6.0</sparkle:version>
@@ -31,13 +68,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://snap-line.app/updates/Snapline-4.6.0.zip" length="20316164" type="application/octet-stream" sparkle:edSignature="6mhOuCcVgmf8FEow8HD7nAoBMVsgbBE3920h08q6IBlkMIppmaFRC3BJcGKBm3q59klewxaaeWAm5V+/WDaKBg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://snap-line.app/updates/Snapline4.6.0-4.5.3.delta" sparkle:deltaFrom="4.5.3" length="2817814" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PTsmk+9pUYNvsKNvlK/VoPn1ME3AT3s/oRSqeKGXE7NTEjvzffQ9yBH1Zditpy2Zbp6/cnsY7NdpMj5Yhky4Cw=="/>
-                <enclosure url="https://snap-line.app/updates/Snapline4.6.0-4.5.2.delta" sparkle:deltaFrom="4.5.2" length="3292942" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/Jz21tCRDa/Snk25JvJ6/u7MIT/N5IPHsTjOTfLiY7v0d9bzvBdpNiYe2o+uyoaIP+zGQrT7mbJq1hX322IABA=="/>
-                <enclosure url="https://snap-line.app/updates/Snapline4.6.0-4.5.1.delta" sparkle:deltaFrom="4.5.1" length="3352526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KeGgVqeTzcMAGZhLEQykDZu7eH7mP+MovZOgoeoiaMnY3L3wCwRkqhLlQA73lDI9Ap3xIcosuqnYM8NCp5IRDA=="/>
-                <enclosure url="https://snap-line.app/updates/Snapline4.6.0-4.5.0.delta" sparkle:deltaFrom="4.5.0" length="3695634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BuKFqcTm68ff4Ooe2n0PkNcttJ9DN5XFpfKqs0KrU1OUFD8YkvAJqOlCOGsc0ct3nh1dPu5XIfrikQVRztKyAw=="/>
-                <enclosure url="https://snap-line.app/updates/Snapline4.6.0-4.4.0.delta" sparkle:deltaFrom="4.4.0" length="13191910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="I5dzVYeiOUflsE5KFo+YPhTSiWUvVpTlebsGGryif4RrNVqGXdko7jRZGSBD00xg6VBbW9VdImNLJNBncr8yBA=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>4.5.3</title>
