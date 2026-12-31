@@ -23,7 +23,8 @@ extension, or Snapling. This Snapline is macOS only.
 
 ## Facts
 
-- **Platform:** macOS 14 (Sonoma) or later, Apple Silicon and Intel.
+- **Platform:** macOS 14 (Sonoma) or later, Apple Silicon and Intel. On
+  macOS 14, use Snapline 4.4.0 for now: https://snap-line.app/download/.
   Translation needs macOS 15.
 - **Snapline Studio:** included in every Snapline license, with no add-on and
   no separate price. A Studio take records the screen, the pointer and the
@@ -33,7 +34,7 @@ extension, or Snapling. This Snapline is macOS only.
   absent and the rest of Snapline is unchanged. Generated captions need
   macOS 26.
 - **Built with:** Swift, on AppKit and SwiftUI. No bundled runtime; the DMG is
-  about 9 MB.
+  about 20 MB.
 - **Pricing:** a one-time purchase with a perpetual license. **Not a
   subscription.** A purchase includes every version published within one year
   of the purchase date, and those versions stay yours; later versions need an
